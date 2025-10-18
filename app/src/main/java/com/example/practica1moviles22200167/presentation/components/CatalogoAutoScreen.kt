@@ -28,22 +28,16 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import coil.compose.AsyncImage
+import com.example.practica1moviles22200167.model.Car
 import java.text.NumberFormat
-
-data class Car(
-    val brand: String,
-    val model: String,
-    val price: Double,
-    val imageUrl: String
-)
 
 class CatalogoAutoViewModel : ViewModel() {
     val cars = listOf(
-        Car("Ferrari", "488 GTB", 250000.0, "https://i.pinimg.com/1200x/44/c3/e2/44c3e202c972538399b153892236d11f.jpg"),
-        Car("Lamborghini", "Huracan", 200000.0, "https://i.pinimg.com/736x/dc/f1/6d/dcf16d578c420dc0faea58c107cd8cb3.jpg"),
-        Car("Porsche", "911 Turbo S", 220000.0, "https://i.pinimg.com/736x/1c/eb/b4/1cebb4d227584ca25b848391b43e49f0.jpg"),
-        Car("McLaren", "720S", 280000.0, "https://i.pinimg.com/736x/16/60/42/1660427072378f1797cdc482a906c62f.jpg"),
-        Car("Aston Martin", "DB11", 210000.0, "https://i.pinimg.com/1200x/2f/f5/17/2ff517eb0a59f7ba4357efbdc60b03ad.jpg")
+        Car("Ferrari", "488 GTB", 250000.0, "https://cdn.motor1.com/images/mgl/OM2x4/s1/ferrari-488-gtb.jpg"),
+        Car("Lamborghini", "Huracan", 200000.0, "https://cdn.motor1.com/images/mgl/2g8Br/s1/lamborghini-huracan-evo-rwd-spyder.jpg"),
+        Car("Porsche", "911 Turbo S", 220000.0, "https://files.porsche.com/filestore/image/multimedia/none/992-turbo-s-modelimage-sideshot/model/cfbb8ed3-1a15-11eb-80d1-005056bbdc38/porsche-model.png"),
+        Car("McLaren", "720S", 280000.0, "https://www.motortrend.com/uploads/sites/10/2019/07/2020-mclaren-720s-spider-coupe-angular-front.png"),
+        Car("Aston Martin", "DB11", 210000.0, "https://www.topgear.com/sites/default/files/2021/08/1-Aston-Martin-DB11.jpg")
     )
 
     val totalCost = cars.sumOf { it.price }
