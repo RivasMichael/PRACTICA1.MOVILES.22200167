@@ -33,11 +33,11 @@ import java.text.NumberFormat
 
 class CatalogoAutoViewModel : ViewModel() {
     val cars = listOf(
-        Car("Ferrari", "488 GTB", 250000.0, "https://cdn.motor1.com/images/mgl/OM2x4/s1/ferrari-488-gtb.jpg"),
-        Car("Lamborghini", "Huracan", 200000.0, "https://cdn.motor1.com/images/mgl/2g8Br/s1/lamborghini-huracan-evo-rwd-spyder.jpg"),
-        Car("Porsche", "911 Turbo S", 220000.0, "https://files.porsche.com/filestore/image/multimedia/none/992-turbo-s-modelimage-sideshot/model/cfbb8ed3-1a15-11eb-80d1-005056bbdc38/porsche-model.png"),
-        Car("McLaren", "720S", 280000.0, "https://www.motortrend.com/uploads/sites/10/2019/07/2020-mclaren-720s-spider-coupe-angular-front.png"),
-        Car("Aston Martin", "DB11", 210000.0, "https://www.topgear.com/sites/default/files/2021/08/1-Aston-Martin-DB11.jpg")
+        Car("Ferrari", "488 GTB", 250000.0, "https://i.pinimg.com/736x/1e/45/c3/1e45c3264c5e7e80ceec01826ed0149c.jpg"),
+        Car("Lamborghini", "Huracan", 200000.0, "https://i.pinimg.com/736x/0c/d7/c3/0cd7c36501779310b00903ad85a902f6.jpg"),
+        Car("Porsche", "911 Turbo S", 220000.0, "https://i.pinimg.com/736x/92/ac/85/92ac85218345de9a4511a5b5ba76d941.jpg"),
+        Car("McLaren", "720S", 280000.0, "https://i.pinimg.com/736x/73/38/6f/73386fb3338caddc44333c499907d013.jpg"),
+        Car("Aston Martin", "DB11", 210000.0, "https://i.pinimg.com/1200x/5b/e7/c5/5be7c530610bb3216f9ffd9527235c41.jpg")
     )
 
     val totalCost = cars.sumOf { it.price }
